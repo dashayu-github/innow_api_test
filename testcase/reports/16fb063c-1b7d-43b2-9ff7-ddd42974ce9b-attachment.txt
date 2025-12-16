@@ -1,0 +1,32 @@
+INFO     root:http_client.py:56 
+==== HTTP REQUEST ====
+URL: https://api-innow-qa.innow.live:18000/admin/user/account_login
+METHOD: POST
+HEADERS: {}
+PARAMS: None
+DATA: None
+JSON: {'email': 'heyanqiang1223@gmail.com', 'password': '12345678'}
+======================
+INFO     root:http_client.py:92 
+==== HTTP RESPONSE ====
+URL: https://api-innow-qa.innow.live:18000/admin/user/account_login
+STATUS: 200
+COST: 0.825 sec
+RESPONSE: {'status': '200', 'data': {'accessToken': 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjEzNDcyODc2Mzg5MTUyNzY4MCwiaWF0IjoxNzY1MjQ4MjgyLCJleHAiOjE3NjUyNTU0ODIsImF1ZCI6InVua25vd24iLCJpc3MiOiJ1bmtub3duIiwianRpIjoxNDY5ODg1NTE5MzM2ODU3NjB9.fbpHVgE1xQZOyDe7j1ltgJ2sFRf2isnWkzIX49zYShM', 'refreshToken': 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjEzNDcyODc2Mzg5MTUyNzY4MCwiaWF0IjoxNzY1MjQ4MjgyLCJleHAiOjE3NjU4NTMwODIsImF1ZCI6InVua25vd24iLCJpc3MiOiJ1bmtub3duIiwianRpIjoxNDY5ODg1NTE5MzM2ODU3NjF9.HlfleDw7aFwtNju5UbifEeOzeknQmZIST5hwItabLqA', 'expiresIn': 7200, 'tokenType': 'Bearer'}}
+========================
+INFO     root:http_client.py:56 
+==== HTTP REQUEST ====
+URL: https://api-innow-qa.innow.live:18000/admin/withdraw_config/country_add
+METHOD: POST
+HEADERS: {'Authorization': 'Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjEzNDcyODc2Mzg5MTUyNzY4MCwiaWF0IjoxNzY1MjQ4MjgyLCJleHAiOjE3NjUyNTU0ODIsImF1ZCI6InVua25vd24iLCJpc3MiOiJ1bmtub3duIiwianRpIjoxNDY5ODg1NTE5MzM2ODU3NjB9.fbpHVgE1xQZOyDe7j1ltgJ2sFRf2isnWkzIX49zYShM'}
+PARAMS: None
+DATA: None
+JSON: {'name': '安圭拉', 'country': 'AIA', 'code': 'AIA', 'status': 2, 'point_expire_days': None}
+======================
+INFO     root:http_client.py:92 
+==== HTTP RESPONSE ====
+URL: https://api-innow-qa.innow.live:18000/admin/withdraw_config/country_add
+STATUS: 200
+COST: 0.095 sec
+RESPONSE: {'status': '200'}
+========================

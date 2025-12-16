@@ -1,0 +1,9 @@
+
+==== HTTP REQUEST ====
+URL: https://api-innow-qa.innow.live:18000/admin/user/account_login
+METHOD: POST
+HEADERS: {}
+PARAMS: None
+DATA: None
+JSON: {'email': 'heyanqiang1223@gmail.com', 'password': '12345678'}
+======================

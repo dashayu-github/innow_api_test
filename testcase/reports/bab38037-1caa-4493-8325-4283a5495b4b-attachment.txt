@@ -1,0 +1,9 @@
+
+==== HTTP REQUEST ====
+URL: https://api-innow-qa.innow.live:18000/admin/user/account_login
+METHOD: POST
+HEADERS: {'Authorization': 'Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjEzNDcyODc2Mzg5MTUyNzY4MCwiaWF0IjoxNzY1MjY3OTg3LCJleHAiOjE3NjUyNzUxODcsImF1ZCI6InVua25vd24iLCJpc3MiOiJ1bmtub3duIiwianRpIjoxNDcwNzEyMDA0ODQyOTA1NjB9.4DjCld9R6wvgXj-UMXl8UwNV2AXdmRgKC0Am4RfIeHk'}
+PARAMS: None
+DATA: None
+JSON: {'email': 'heyanqiang1223@gmail.com', 'password': '12345678'}
+======================

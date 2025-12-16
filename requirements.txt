@@ -1,0 +1,6 @@
+pytest
+requests
+PyYAML
+allure-pytest
+pydantic
+openpyxl

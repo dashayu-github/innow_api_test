@@ -1,0 +1,8 @@
+host: "https://adm-api.innow.live:38000"
+
+user:
+  username: "heyanqiang1223@gmail.com"
+  password: "12345678"
+
+log:
+  level: "INFO"

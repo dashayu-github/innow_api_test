@@ -1,0 +1,9 @@
+{
+  "status": "200",
+  "data": {
+    "accessToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjEzNDcyODc2Mzg5MTUyNzY4MCwiaWF0IjoxNzY1ODU0OTM5LCJleHAiOjE3NjU4NjIxMzksImF1ZCI6InVua25vd24iLCJpc3MiOiJ1bmtub3duIiwianRpIjoxNDk1MzMwNTY5MTg1MTU3MTJ9.JXBwbJIZWZ01VYCYlFKTlipzzS2-q3yIHMrrUFkqCpM",
+    "refreshToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjEzNDcyODc2Mzg5MTUyNzY4MCwiaWF0IjoxNzY1ODU0OTM5LCJleHAiOjE3NjY0NTk3MzksImF1ZCI6InVua25vd24iLCJpc3MiOiJ1bmtub3duIiwianRpIjoxNDk1MzMwNTY5MTg1MTU3MTN9.KUttWysrkv1gXBinBygLbvGQF6SgJ6Ly7_iHct5L3i4",
+    "expiresIn": 7200,
+    "tokenType": "Bearer"
+  }
+}

@@ -1,0 +1,9 @@
+
+==== HTTP REQUEST ====
+URL: https://api-innow-qa.innow.live:18000/admin/withdraw_config/country_add
+METHOD: POST
+HEADERS: {'Authorization': 'Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjEzNDcyODc2Mzg5MTUyNzY4MCwiaWF0IjoxNzY1MjQ4OTg3LCJleHAiOjE3NjUyNTYxODcsImF1ZCI6InVua25vd24iLCJpc3MiOiJ1bmtub3duIiwianRpIjoxNDY5OTE1MDk4Nzg1MDEzNzZ9.i1jKGWHuXc3WEVphTU50TmFxV1y8-Kk2vkAnvvQxbHA'}
+PARAMS: None
+DATA: None
+JSON: {'name': '安圭拉', 'country': 'AIA', 'code': 'AIA', 'status': 2, 'point_expire_days': None}
+======================

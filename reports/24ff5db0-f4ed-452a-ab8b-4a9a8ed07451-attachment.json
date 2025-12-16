@@ -1,0 +1,97 @@
+{
+  "status": "200",
+  "data": {
+    "items": [
+      {
+        "id": "1962698913840381952",
+        "name": "PayPal  服务商1",
+        "code": "paypal",
+        "config": "payout-config:paypal-jiayushuma",
+        "state": 3,
+        "icon": "",
+        "fee_rate": "1",
+        "min_amount": "0.01",
+        "max_amount": "200",
+        "currency": "USD",
+        "available_balance": "99905.14",
+        "remark": "",
+        "total_funds": "100000",
+        "alarm_threshold": "9999",
+        "priority": 2
+      },
+      {
+        "id": "1963159182760812544",
+        "name": "PayPal服务商2",
+        "code": "paypal",
+        "config": "payout-config:paypal",
+        "state": 2,
+        "icon": "",
+        "fee_rate": "1",
+        "min_amount": "1",
+        "max_amount": "10",
+        "currency": "USD",
+        "available_balance": "99984.8",
+        "remark": "",
+        "total_funds": "100000",
+        "alarm_threshold": "999",
+        "priority": 3
+      },
+      {
+        "id": "1972231250240532480",
+        "name": "Mo服务商",
+        "code": "mpound",
+        "config": "payout-config:mpoundpay",
+        "state": 2,
+        "icon": "",
+        "fee_rate": "1",
+        "min_amount": "1",
+        "max_amount": "10",
+        "currency": "USD",
+        "available_balance": "10000",
+        "remark": "",
+        "total_funds": "10000",
+        "alarm_threshold": "9999",
+        "priority": 5
+      },
+      {
+        "id": "1979027010542419968",
+        "name": "Hipay服务商测试",
+        "code": "haipay",
+        "config": "payout-config:haipay",
+        "state": 2,
+        "icon": "",
+        "fee_rate": "2.8",
+        "min_amount": "1",
+        "max_amount": "100",
+        "currency": "USD",
+        "available_balance": "10000",
+        "remark": "",
+        "total_funds": "10000",
+        "alarm_threshold": "9999",
+        "priority": 8
+      },
+      {
+        "id": "1988789368107401216",
+        "name": "frotoom1",
+        "code": "fortoon",
+        "config": "payout-config:fortoon",
+        "state": 2,
+        "icon": "",
+        "fee_rate": "0",
+        "min_amount": "0.01",
+        "max_amount": "100",
+        "currency": "USD",
+        "available_balance": "10000",
+        "remark": "",
+        "total_funds": "10000",
+        "alarm_threshold": "1000",
+        "priority": 1
+      }
+    ],
+    "result": {
+      "cur_page": "1",
+      "page_num": "1",
+      "total": "5"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+env: qa
+
+dev:
+  host: "https://api-dev.xxx.com"
+  username: "test_user"
+  password: "123456"
+
+prod:
+  host: "https://api.xxx.com"
+  username: "prod_user"
+  password: "888888"
+
+qa:
+  host: "https://api-innow-qa.innow.live"
+  login:
+    url: "/api/auth/signin"
+    username: "qa1001@pitayagames.com"
+    password: "12345678"
+  session:
+    url: "/api/auth/session"
+  me:
+    url: "/api/user/me"

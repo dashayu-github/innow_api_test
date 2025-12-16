@@ -1,0 +1,97 @@
+{
+  "status": "200",
+  "data": {
+    "items": [
+      {
+        "id": "1958008756214759424",
+        "name": "Fortoon",
+        "code": "fortoon",
+        "config": "payout-config:fortoon",
+        "state": 2,
+        "icon": "",
+        "fee_rate": "5",
+        "min_amount": "0.01",
+        "max_amount": "10000",
+        "currency": "USD",
+        "available_balance": "5000",
+        "remark": "",
+        "total_funds": "5000",
+        "alarm_threshold": "10",
+        "priority": 2
+      },
+      {
+        "id": "1963158348337586178",
+        "name": "MpoundPay",
+        "code": "mpound",
+        "config": "payout-config:mpoundpay",
+        "state": 2,
+        "icon": "",
+        "fee_rate": "2",
+        "min_amount": "0.01",
+        "max_amount": "2",
+        "currency": "USD",
+        "available_balance": "1000",
+        "remark": "",
+        "total_funds": "1000",
+        "alarm_threshold": "100",
+        "priority": 99
+      },
+      {
+        "id": "1965971914585694202",
+        "name": "HaiPay",
+        "code": "haipay",
+        "config": "payout-config:haipay",
+        "state": 2,
+        "icon": "",
+        "fee_rate": "2",
+        "min_amount": "1",
+        "max_amount": "1000",
+        "currency": "USD",
+        "available_balance": "10000",
+        "remark": "",
+        "total_funds": "1000",
+        "alarm_threshold": "10",
+        "priority": 1
+      },
+      {
+        "id": "1965971914585694208",
+        "name": "Paypal-test",
+        "code": "paypal",
+        "config": "payout-config:paypal",
+        "state": 3,
+        "icon": "",
+        "fee_rate": "2",
+        "min_amount": "0.01",
+        "max_amount": "1000",
+        "currency": "USD",
+        "available_balance": "490.29",
+        "remark": "",
+        "total_funds": "500",
+        "alarm_threshold": "10",
+        "priority": 23
+      },
+      {
+        "id": "1972903174998351872",
+        "name": "HaiPay",
+        "code": "haipay",
+        "config": "payout-config:haipay",
+        "state": 2,
+        "icon": "",
+        "fee_rate": "5",
+        "min_amount": "0.01",
+        "max_amount": "1000",
+        "currency": "USD",
+        "available_balance": "500",
+        "remark": "",
+        "total_funds": "500",
+        "alarm_threshold": "100",
+        "priority": 3
+      }
+    ],
+    "result": {
+      "cur_page": "1",
+      "page_num": "1",
+      "total": "5"
+    }
+  }
+}

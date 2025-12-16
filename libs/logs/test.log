@@ -1,0 +1,14 @@
+2025-11-27 12:41:59,761 - root - INFO - 
+        ====HTTP RESPONSE====
+        URL :/api/earning/invitation_query
+        status code :200
+        COST: 1.808 sec
+        RESPONSE:{'status': '200', 'data': {'hasMaster': False, 'totalEarned': 0, 'totalInvited': 0, 'todayEarned': 0, 'todayInvited': 0, 'dailyRewardClaimed': False, 'dailyRewardAmount': 10, 'dailyRewardClaimTime': 0}, 'message': 'OK'}
+        ====================
+2025-11-27 12:45:11,855 - root - INFO - 
+        ====HTTP RESPONSE====
+        URL :/api/earning/invitation_query
+        status code :200
+        COST: 0.098 sec
+        RESPONSE:{'status': '200', 'data': {'hasMaster': False, 'totalEarned': 0, 'totalInvited': 0, 'todayEarned': 0, 'todayInvited': 0, 'dailyRewardClaimed': False, 'dailyRewardAmount': 10, 'dailyRewardClaimTime': 0}, 'message': 'OK'}
+        ====================

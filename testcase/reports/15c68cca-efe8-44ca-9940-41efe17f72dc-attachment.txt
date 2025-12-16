@@ -1,0 +1,9 @@
+
+==== HTTP REQUEST ====
+URL: https://api-innow-qa.innow.live:18000/admin/withdraw_config/country_delete
+METHOD: POST
+HEADERS: {'Authorization': 'Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjEzNDcyODc2Mzg5MTUyNzY4MCwiaWF0IjoxNzY1MjQ5MjA2LCJleHAiOjE3NjUyNTY0MDYsImF1ZCI6InVua25vd24iLCJpc3MiOiJ1bmtub3duIiwianRpIjoxNDY5OTI0MjQ2MTAwNjY0MzJ9.5M7icQl7K5B6W5oqzsQweIyGE24zM4eh7HewhZKdlXo'}
+PARAMS: None
+DATA: None
+JSON: {'id': '146992174851846144'}
+======================

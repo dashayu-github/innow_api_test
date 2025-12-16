@@ -1,0 +1,1 @@
+https://api-stg.innow.live:38002/admin/withdraw_config/channel_config_list

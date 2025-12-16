@@ -1,0 +1,4 @@
+[32mINFO    [0m api_test:http_client.py:67 HTTP POST https://api-stg.innow.live:38002/admin/withdraw_config/country_add
+[32mINFO    [0m api_test:http_client.py:68 Headers: {'Authorization': 'Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjE0NzA4MjEyMTc2OTYxOTQ1NiwiaWF0IjoxNzY1MzI5NTA4LCJleHAiOjE3NjUzMzY3MDgsImF1ZCI6InVua25vd24iLCJpc3MiOiJ1bmtub3duIiwianRpIjoxNDczMjkyMzg2Mzk1NDYzNjh9.SAtoUOgjX0ZzE9Uo41Op6V_MOYzKiwXcGBKqalboxM4'}
+[32mINFO    [0m api_test:http_client.py:69 Payload: {'json': {'name': '安圭拉', 'country': 'AIA', 'code': 'AIA', 'status': 2, 'point_expire_days': None}}
+[32mINFO    [0m api_test:http_client.py:93 Response: 200 {"status":"200"}

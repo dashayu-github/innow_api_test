@@ -1,0 +1,7 @@
+
+==== HTTP RESPONSE ====
+URL: https://api-innow-qa.innow.live:18000/admin/user/account_login
+STATUS: 200
+COST: 0.807 sec
+RESPONSE: {'status': '200', 'data': {'accessToken': 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjEzNDcyODc2Mzg5MTUyNzY4MCwiaWF0IjoxNzY1MjQ4ODI2LCJleHAiOjE3NjUyNTYwMjYsImF1ZCI6InVua25vd24iLCJpc3MiOiJ1bmtub3duIiwianRpIjoxNDY5OTA4MzExMjY4Njc5Njh9.lnUDSnOUUsIoq9_3qD6kMyog0cTPTFV8BtKxxQkqIxI', 'refreshToken': 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjEzNDcyODc2Mzg5MTUyNzY4MCwiaWF0IjoxNzY1MjQ4ODI2LCJleHAiOjE3NjU4NTM2MjYsImF1ZCI6InVua25vd24iLCJpc3MiOiJ1bmtub3duIiwianRpIjoxNDY5OTA4MzExMjY4Njc5Njl9.WQGutcLVoQmJWN9U1pAXiljF9aQiwsZgC4sMGHak7tk', 'expiresIn': 7200, 'tokenType': 'Bearer'}}
+========================

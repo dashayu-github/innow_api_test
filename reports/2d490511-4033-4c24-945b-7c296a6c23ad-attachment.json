@@ -1,0 +1,33 @@
+{
+  "status": "200",
+  "data": [
+    {
+      "id": "111466491555880960",
+      "paymentChannelId": "1962698650056409088",
+      "paymentChannelName": "frotoom1",
+      "code": "fortoon",
+      "status": 2
+    },
+    {
+      "id": "112309577047744512",
+      "paymentChannelId": "1962698913840381952",
+      "paymentChannelName": "PayPal  服务商1",
+      "code": "paypal",
+      "status": 2
+    },
+    {
+      "id": "127793365651009536",
+      "paymentChannelId": "1979027010542419968",
+      "paymentChannelName": "Hipay服务商测试",
+      "code": "haipay",
+      "status": 2
+    },
+    {
+      "id": "134733013359013888",
+      "paymentChannelId": "1972231250240532480",
+      "paymentChannelName": "Mo服务商",
+      "code": "mpound",
+      "status": 2
+    }
+  ]
+}

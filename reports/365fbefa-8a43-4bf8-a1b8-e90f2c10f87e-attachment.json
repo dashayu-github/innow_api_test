@@ -1,0 +1,26 @@
+{
+  "status": "200",
+  "data": [
+    {
+      "id": "111531511823495168",
+      "paymentChannelId": "1965971914585694208",
+      "paymentChannelName": "Paypal-test",
+      "code": "paypal",
+      "status": 2
+    },
+    {
+      "id": "116602322030669824",
+      "paymentChannelId": "1963158348337586178",
+      "paymentChannelName": "MpoundPay",
+      "code": "mpound",
+      "status": 2
+    },
+    {
+      "id": "121669524388442112",
+      "paymentChannelId": "1972903174998351872",
+      "paymentChannelName": "HaiPay",
+      "code": "haipay",
+      "status": 2
+    }
+  ]
+}

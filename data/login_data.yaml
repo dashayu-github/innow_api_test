@@ -1,0 +1,14 @@
+valid:
+  email: "qa1001@pitayagames.com"
+  password: "12345678"
+  status: "200"
+
+wrong_password:
+  email: "qa1001@pitayagames.com"
+  password: "123456789"
+  status: "400"
+
+empty_password:
+  username: "qa1001@pitayagames.com"
+  password: ""
+  expected_code: "400"
