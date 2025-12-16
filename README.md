@@ -111,12 +111,14 @@ Excel 示例字段：
 ### 1. 在命令行执行所有测试
 
     pytest -vs --alluredir=./report/allure 
+### 2. 指定环境运行
+    pytest --env qa  -vs --alluredir=./report/allure 
 
-### 2. 打开 Allure 报告
+### 3. 打开 Allure 报告
 
     allure serve ./report/allure
 
-### 3. 启动 Web 管理端（可选）
+### 4. 启动 Web 管理端（可选）（只实现了一部分、可以忽略）
 
     uvicorn web.main:app --reload --port 8000
 
